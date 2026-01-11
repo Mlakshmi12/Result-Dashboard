@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Result Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="card">
+    <h2>Student Result Dashboard</h2>
+
+    <input type="text" id="name" placeholder="Student Name">
+
+    <div class="marks">
+      <input type="number" placeholder="Subject 1" id="m1">
+      <input type="number" placeholder="Subject 2" id="m2">
+      <input type="number" placeholder="Subject 3" id="m3">
+      <input type="number" placeholder="Subject 4" id="m4">
+      <input type="number" placeholder="Subject 5" id="m5">
+    </div>
+
+    <button onclick="calculate()">Generate Result</button>
+
+    <div class="result" id="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
